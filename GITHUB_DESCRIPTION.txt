@@ -1,0 +1,11 @@
+GITHUB ABOUT (<= 350 chars):
+Standalone AI-coding ruleset (Claude Code & Codex) for reproducible data science, machine learning, and statistical workflows with automated data-leakage and split-integrity checks. Zero-dependency Python hooks, 3 skills, 2 agents, and safe cross-platform installer.
+
+DETAILED DESCRIPTION:
+An L1 -> L2 -> L3 -> L4 harness focused on preventing data leakage, enforcing clean train/validation/test splits, and ensuring reproducible ML experiments. Features split_leakage_guard.py (including notebook output hygiene), split_hash_tool.py for SHA-256 dataset hashing plus ID and temporal overlap detection, ds_health_check.py, and canary_test.py. Includes 1:1 Claude Code & Codex parity, 3 skills (eda-and-data-hygiene, split-and-baseline, repro-validation), 2 agents (leakage-auditor, stats-reviewer), DATA_SCIENCE_ML_PLAYBOOK.md, and EXPERIMENT_LOG.template.md.
+
+TOPICS:
+claude-code, codex, data-science, machine-learning, data-leakage, reproducibility, mlops
+
+AUTHOR:
+AirMamba23 (https://github.com/AirMamba23)
